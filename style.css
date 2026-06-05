@@ -4,3 +4,11 @@ body {
   font-family: sans-serif;
   text-align: center;
 }
+button {
+  background-color: rgba(230,249,255,1);
+  color: rgba(57,212,255,1);
+}
+input {
+  background-color: rgba(230,249,255,1);
+  color: rgba(57,212,255,1);
+}
